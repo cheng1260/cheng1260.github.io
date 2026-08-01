@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ccheng 开发者工具集</title>
+<style>
+  :root { --bg:#0f1115; --card:#181b22; --border:#262b36; --text:#e8eaed; --dim:#9aa3b2; --accent:#4f8cff; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text); font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif; line-height:1.7; }
+  .wrap { max-width:860px; margin:0 auto; padding:48px 24px 80px; }
+  header { text-align:center; padding:32px 0 40px; border-bottom:1px solid var(--border); margin-bottom:40px; }
+  header h1 { font-size:28px; letter-spacing:1px; }
+  header p { color:var(--dim); margin-top:8px; font-size:15px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:24px 28px; margin-bottom:20px; }
+  .card h2 { font-size:19px; margin-bottom:6px; display:flex; align-items:center; gap:10px; }
+  .badge { font-size:12px; background:#232a38; color:var(--accent); border:1px solid #2f3a52; padding:2px 10px; border-radius:20px; font-weight:normal; }
+  .card p { color:var(--dim); font-size:14.5px; }
+  .features { list-style:none; margin-top:12px; }
+  .features li { padding:6px 0 6px 24px; position:relative; color:var(--text); font-size:14.5px; }
+  .features li::before { content:"✓"; position:absolute; left:0; color:var(--accent); font-weight:bold; }
+  .tools { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; margin-top:8px; }
+  .tool { background:#13161d; border:1px solid var(--border); border-radius:10px; padding:16px 18px; }
+  .tool h3 { font-size:15px; color:var(--accent); margin-bottom:4px; }
+  .tool p { font-size:13px; color:var(--dim); }
+  footer { text-align:center; color:var(--dim); font-size:13px; margin-top:48px; }
+  a { color:var(--accent); text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>ccheng 开发者工具集</h1>
+    <p>专注效率工具的独立开发者 · 让日常重复工作更简单</p>
+  </header>
+
+  <div class="card">
+    <h2>抖音收藏夹AI整理 <span class="badge">新项目</span></h2>
+    <p>自动拉取抖音收藏夹中的视频，使用 AI 为每一条收藏生成内容总结，帮你把收藏夹变成知识库。</p>
+    <ul class="features">
+      <li>自动采集收藏夹视频（按文件夹分类）</li>
+      <li>AI 生成视频内容总结，一键复制</li>
+      <li>支持下载无水印视频</li>
+      <li>历史记录管理，一键导出到 Obsidian 知识库</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>其他工具</h2>
+    <div class="tools">
+      <div class="tool"><h3>Excel 搜索工具</h3><p>WinForms 桌面端，快速搜索 Excel 内容。</p></div>
+      <div class="tool"><h3>Pic Batch Auto Renamer</h3><p>图片批量重命名工具，自定义前后缀。</p></div>
+      <div class="tool"><h3>LAB 颜色迁移工具</h3><p>童装/服装调色，LAB 色彩空间迁移。</p></div>
+      <div class="tool"><h3>视频压缩器</h3><p>Android 端 MediaCodec 硬件压缩。</p></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>联系邮箱：<a href="mailto:2478688964@qq.com">2478688964@qq.com</a> · © 2026 ccheng</p>
+  </footer>
+</div>
+</body>
+</html>
